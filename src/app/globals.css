@@ -1,0 +1,29 @@
+:root { color-scheme: light; --border: #e2e2e6; --muted: #63636e; --accent: #2447d8; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; color: #17171b; background: #fafafb; line-height: 1.5; }
+header { display: flex; justify-content: space-between; padding: 1rem max(1rem, calc(50% - 30rem)); background: #fff; border-bottom: 1px solid var(--border); }
+a { color: var(--accent); }
+.brand { font-weight: 700; color: inherit; text-decoration: none; }
+main { max-width: 62rem; margin: 0 auto; padding: 1rem; }
+ul { list-style: none; padding: 0; }
+h2 { font-size: 1.05rem; margin: 0; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr)); }
+.card { display: flex; flex-direction: column; gap: .5rem; background: #fff; border: 1px solid var(--border); border-radius: .6rem; padding: 1rem; }
+.card p { margin: 0; }
+.row { display: flex; justify-content: space-between; gap: 1rem; }
+.grow { flex: 1; }
+.muted { color: var(--muted); font-size: .9rem; }
+.error { color: #b3261e; }
+button { font: inherit; padding: .5rem .9rem; border: 1px solid var(--accent); border-radius: .4rem; background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+button.secondary { background: #fff; color: var(--accent); }
+button.link { background: none; border: 0; color: var(--muted); text-decoration: underline; }
+.lines li { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: .75rem 0; border-bottom: 1px solid var(--border); }
+.stepper { display: flex; align-items: center; gap: .75rem; }
+.amount { min-width: 5rem; text-align: right; font-variant-numeric: tabular-nums; }
+.totals { display: grid; grid-template-columns: 1fr auto; gap: .25rem 2rem; max-width: 20rem; margin-left: auto; }
+.totals dd { margin: 0; text-align: right; }
+.totals dt:last-of-type, .totals dd:last-of-type { font-weight: 700; }
+form { display: grid; gap: .75rem; max-width: 24rem; }
+label { display: grid; gap: .25rem; }
+input { font: inherit; padding: .5rem; border: 1px solid var(--border); border-radius: .4rem; }
